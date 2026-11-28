@@ -18,5 +18,9 @@
 	"bigfish": {
 		"Currency": "Gems",
 	  	"Amount": 500
+	},
+	"500k": {
+		"Currency": "Gems",
+	  	"Amount": 500
 	}
 }
