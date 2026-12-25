@@ -18,5 +18,9 @@
 	"christmas2026": {
 		"Currency": "Gems",
 	  	"Amount": 500
+	},
+	"merrychristmas": {
+		"Currency": "Gems",
+	  	"Amount": 5000
 	}
 }
